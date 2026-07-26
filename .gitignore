@@ -1,0 +1,13 @@
+# This repository may be stored directly inside an installed game launcher.
+# Ignore everything not explicitly listed so proprietary binaries, logs,
+# caches, backups, and account-related data cannot be committed accidentally.
+*
+
+# Publish only the original patch source, launchers, and documentation.
+!.gitignore
+!README.md
+!GOOGLE_AUTO_LOGIN_PATCH.md
+!NikkeGoogleLoginPatch.ps1
+!Install-Browser-Assist-Patch.cmd
+!Repair-Browser-Assist-Patch.cmd
+!Uninstall-Browser-Assist-Patch.cmd
