@@ -7,6 +7,7 @@
 !.gitignore
 !README.md
 !GOOGLE_AUTO_LOGIN_PATCH.md
+!LICENSE
 !NikkeGoogleLoginPatch.ps1
 !Install-Browser-Assist-Patch.cmd
 !Repair-Browser-Assist-Patch.cmd

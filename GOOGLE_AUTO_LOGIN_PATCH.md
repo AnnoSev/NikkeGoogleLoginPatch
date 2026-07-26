@@ -219,6 +219,9 @@ requires a researcher to review substantial launcher changes.
 
 ## Privacy and publication
 
+This repository is licensed under `CC-BY-NC-4.0`. The canonical legal code is
+linked from `LICENSE`.
+
 Do not publish:
 
 - `client_ui.vfs` or its backups

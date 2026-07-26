@@ -127,11 +127,16 @@ Useful contributions include:
 Do not submit Google cookies, OAuth tokens, game tickets, account data, launcher
 binaries, VFS archives, captured sessions, or private logs.
 
+## License
+
+This project is licensed under the
+[Creative Commons Attribution-NonCommercial 4.0 International](LICENSE)
+license (`CC-BY-NC-4.0`). Commercial use is not permitted. The controlling
+legal code is available at
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.
+
 ## Disclaimer
 
 This is an unofficial research project and is not affiliated with Shift Up,
 Level Infinite, Tencent, Google, or the NIKKE project. Launcher updates can break
 the patch. Review the source and keep a working backup before use.
-
-No license is included yet. The repository owner should choose one before
-accepting third-party contributions.
